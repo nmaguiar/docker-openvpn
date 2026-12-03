@@ -21,15 +21,25 @@
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
     Fingerprint: sha256:99ee78b3755a4f3e5eaaad1429f960fac62f8bbeebf40a1781ef45cc69559e6a
+    Title: 'busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root'
     Description: Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox httpd without an explicit document root or reduced-privilege user when HTTPD_OPTS is unset. In the validated standard OpenRC boot path, the service runs as UID/GID 0 with / as its working directory and listens on port 80. Because BusyBox uses its current directory as the default HTTP home, an unauthenticated network client can retrieve URL-addressable files and special filesystem objects that the root process can open.
-    Severity: UNKNOWN
+    Severity: HIGH
     CweIDs:
     - CWE-552
+    VendorSeverity:
+      redhat: 3
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 7.5
     References:
+    - https://access.redhat.com/security/cve/CVE-2026-140044
     - https://fluidattacks.com/advisories/pulp
     - https://gitlab.alpinelinux.org/alpine/aports/-/blob/06463674236653aa3ba0795479b04675c29e668c/main/busybox/httpd.initd
     - https://gitlab.alpinelinux.org/alpine/aports/-/commit/670c4c332e98ff2e88db95867c088c82161d1cf5
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-140044
     - https://pkgs.alpinelinux.org/package/edge/main/x86_64/busybox-extras-openrc
+    - https://www.cve.org/CVERecord?id=CVE-2026-140044
     PublishedDate: '2026-12-01T18:17:26.577Z'
     LastModifiedDate: '2026-12-01T22:17:59.123Z'
   - VulnerabilityID: CVE-2026-140044
@@ -50,15 +60,25 @@
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
     Fingerprint: sha256:6d05462eb89297820bd51414c1ba46f95ed00c49289f89de2d9a0738abbf83b4
+    Title: 'busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root'
     Description: Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox httpd without an explicit document root or reduced-privilege user when HTTPD_OPTS is unset. In the validated standard OpenRC boot path, the service runs as UID/GID 0 with / as its working directory and listens on port 80. Because BusyBox uses its current directory as the default HTTP home, an unauthenticated network client can retrieve URL-addressable files and special filesystem objects that the root process can open.
-    Severity: UNKNOWN
+    Severity: HIGH
     CweIDs:
     - CWE-552
+    VendorSeverity:
+      redhat: 3
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 7.5
     References:
+    - https://access.redhat.com/security/cve/CVE-2026-140044
     - https://fluidattacks.com/advisories/pulp
     - https://gitlab.alpinelinux.org/alpine/aports/-/blob/06463674236653aa3ba0795479b04675c29e668c/main/busybox/httpd.initd
     - https://gitlab.alpinelinux.org/alpine/aports/-/commit/670c4c332e98ff2e88db95867c088c82161d1cf5
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-140044
     - https://pkgs.alpinelinux.org/package/edge/main/x86_64/busybox-extras-openrc
+    - https://www.cve.org/CVERecord?id=CVE-2026-140044
     PublishedDate: '2026-12-01T18:17:26.577Z'
     LastModifiedDate: '2026-12-01T22:17:59.123Z'
   - VulnerabilityID: CVE-2026-107494
@@ -291,6 +311,73 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-107496
     PublishedDate: '2026-11-10T19:18:02.583Z'
     LastModifiedDate: '2026-11-16T19:17:24.6Z'
+  - VulnerabilityID: CVE-2026-120666
+    PkgID: libcrypto3@3.5.8-r0
+    PkgName: libcrypto3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcrypto3@3.5.8-r0?arch=x86_64&distro=3.24.2
+      UID: ea81378abc40b85e
+    InstalledVersion: 3.5.8-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:e2de96513ba9eb53b431787ec8a65cdde380ac4772a3e4c4b714dcfde2a102b5
+      DiffID: sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120666
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:b693002381a3572d5606f07d88abc24708974cb3f4b03aa46bcc727f753cb2cd
+    Title: 'Issue summary: An application that passes additional authenticated dat ...'
+    Description: |-
+      Issue summary: An application that passes additional authenticated data to
+      EVP_EncryptUpdate() or EVP_DecryptUpdate() after the plaintext when using
+      AES-SIV may have that data excluded from authentication, while the call still
+      reports success.
+
+      Impact summary: Data an application intended to authenticate within a message
+      is silently left unauthenticated. An attacker can forge the AAD in messages
+      sent or received by such an application.
+
+      CWE: CWE-345: Insufficient Verification of Data Authenticity
+
+      Description: AES-SIV in the default provider is an AEAD mode, and
+      EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to fold every piece
+      of additional authenticated data (AAD) into the S2V state before the tag is
+      computed. When an application supplies AAD after the plaintext,
+      aes_siv_cipher() still hands it to ossl_siv128_aad(), but the tag has already
+      been computed and that state is never read again. The call returns success and
+      leaves nothing on the error queue.
+
+      Only applications that use AES-SIV through the default provider and pass AAD
+      in that order are exposed. The usual sequence, setting the tag and supplying
+      AAD before the ciphertext, is unaffected, and OpenSSL's own TLS, QUIC and CMS
+      implementations do not use AES-SIV this way. Other AEAD ciphers either reject
+      late AAD or authenticate it.
+
+      A signer that supplies AAD after the plaintext produces a tag covering only
+      the AAD sent before it, so an attacker can drop the later AAD and the message
+      still verifies. The severity is Low because the flaw depends on an unusual
+      call order chosen by the application.
+
+      FIPS impact: no
+      The AES-SIV algorithms are not FIPS validated.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-345
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://github.com/advisories/GHSA-jmxr-64pp-4vfg
+    - https://github.com/openssl/openssl/commit/429ed93eed02e337ac260d45a583353edab40070
+    - https://github.com/openssl/openssl/commit/a35cd3a5625b83643e4896115683cc12f39a8df6
+    - https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada25224ba04261310c41
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-120666
+    - https://openssl-library.org/news/secadv/20261201.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-120666
+    PublishedDate: '2026-12-01T17:17:20.363Z'
+    LastModifiedDate: '2026-12-01T17:17:20.363Z'
   - VulnerabilityID: CVE-2026-121482
     PkgID: libcrypto3@3.5.8-r0
     PkgName: libcrypto3
@@ -912,70 +999,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-88823
     PublishedDate: '2026-11-10T19:21:34.847Z'
     LastModifiedDate: '2026-11-16T20:19:17.89Z'
-  - VulnerabilityID: CVE-2026-120666
-    PkgID: libcrypto3@3.5.8-r0
-    PkgName: libcrypto3
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/libcrypto3@3.5.8-r0?arch=x86_64&distro=3.24.2
-      UID: ea81378abc40b85e
-    InstalledVersion: 3.5.8-r0
-    FixedVersion: 3.5.10-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:e2de96513ba9eb53b431787ec8a65cdde380ac4772a3e4c4b714dcfde2a102b5
-      DiffID: sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120666
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:b693002381a3572d5606f07d88abc24708974cb3f4b03aa46bcc727f753cb2cd
-    Title: '[AES-SIV Silently Ignores Additional Authenticated Data Supplied After Plaintext]'
-    Description: |-
-      Issue summary: An application that passes additional authenticated data to
-      EVP_EncryptUpdate() or EVP_DecryptUpdate() after the plaintext when using
-      AES-SIV may have that data excluded from authentication, while the call still
-      reports success.
-
-      Impact summary: Data an application intended to authenticate within a message
-      is silently left unauthenticated. An attacker can forge the AAD in messages
-      sent or received by such an application.
-
-      CWE: CWE-345: Insufficient Verification of Data Authenticity
-
-      Description: AES-SIV in the default provider is an AEAD mode, and
-      EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to fold every piece
-      of additional authenticated data (AAD) into the S2V state before the tag is
-      computed. When an application supplies AAD after the plaintext,
-      aes_siv_cipher() still hands it to ossl_siv128_aad(), but the tag has already
-      been computed and that state is never read again. The call returns success and
-      leaves nothing on the error queue.
-
-      Only applications that use AES-SIV through the default provider and pass AAD
-      in that order are exposed. The usual sequence, setting the tag and supplying
-      AAD before the ciphertext, is unaffected, and OpenSSL's own TLS, QUIC and CMS
-      implementations do not use AES-SIV this way. Other AEAD ciphers either reject
-      late AAD or authenticate it.
-
-      A signer that supplies AAD after the plaintext produces a tag covering only
-      the AAD sent before it, so an attacker can drop the later AAD and the message
-      still verifies. The severity is Low because the flaw depends on an unusual
-      call order chosen by the application.
-
-      FIPS impact: no
-      The AES-SIV algorithms are not FIPS validated.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-345
-    References:
-    - https://github.com/advisories/GHSA-jmxr-64pp-4vfg
-    - https://github.com/openssl/openssl/commit/429ed93eed02e337ac260d45a583353edab40070
-    - https://github.com/openssl/openssl/commit/a35cd3a5625b83643e4896115683cc12f39a8df6
-    - https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada25224ba04261310c41
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-120666
-    - https://openssl-library.org/news/secadv/20261201.txt
-    PublishedDate: '2026-12-01T17:17:20.363Z'
-    LastModifiedDate: '2026-12-01T17:17:20.363Z'
   - VulnerabilityID: CVE-2026-107494
     PkgID: libssl3@3.5.8-r0
     PkgName: libssl3
@@ -1206,6 +1229,73 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-107496
     PublishedDate: '2026-11-10T19:18:02.583Z'
     LastModifiedDate: '2026-11-16T19:17:24.6Z'
+  - VulnerabilityID: CVE-2026-120666
+    PkgID: libssl3@3.5.8-r0
+    PkgName: libssl3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libssl3@3.5.8-r0?arch=x86_64&distro=3.24.2
+      UID: 6a7342e4ca9c5067
+    InstalledVersion: 3.5.8-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:e2de96513ba9eb53b431787ec8a65cdde380ac4772a3e4c4b714dcfde2a102b5
+      DiffID: sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120666
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:c2614bb0da5b10471f480d1d28d848c1ca7bdcc205e828a006f5802e1ad747fe
+    Title: 'Issue summary: An application that passes additional authenticated dat ...'
+    Description: |-
+      Issue summary: An application that passes additional authenticated data to
+      EVP_EncryptUpdate() or EVP_DecryptUpdate() after the plaintext when using
+      AES-SIV may have that data excluded from authentication, while the call still
+      reports success.
+
+      Impact summary: Data an application intended to authenticate within a message
+      is silently left unauthenticated. An attacker can forge the AAD in messages
+      sent or received by such an application.
+
+      CWE: CWE-345: Insufficient Verification of Data Authenticity
+
+      Description: AES-SIV in the default provider is an AEAD mode, and
+      EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to fold every piece
+      of additional authenticated data (AAD) into the S2V state before the tag is
+      computed. When an application supplies AAD after the plaintext,
+      aes_siv_cipher() still hands it to ossl_siv128_aad(), but the tag has already
+      been computed and that state is never read again. The call returns success and
+      leaves nothing on the error queue.
+
+      Only applications that use AES-SIV through the default provider and pass AAD
+      in that order are exposed. The usual sequence, setting the tag and supplying
+      AAD before the ciphertext, is unaffected, and OpenSSL's own TLS, QUIC and CMS
+      implementations do not use AES-SIV this way. Other AEAD ciphers either reject
+      late AAD or authenticate it.
+
+      A signer that supplies AAD after the plaintext produces a tag covering only
+      the AAD sent before it, so an attacker can drop the later AAD and the message
+      still verifies. The severity is Low because the flaw depends on an unusual
+      call order chosen by the application.
+
+      FIPS impact: no
+      The AES-SIV algorithms are not FIPS validated.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-345
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://github.com/advisories/GHSA-jmxr-64pp-4vfg
+    - https://github.com/openssl/openssl/commit/429ed93eed02e337ac260d45a583353edab40070
+    - https://github.com/openssl/openssl/commit/a35cd3a5625b83643e4896115683cc12f39a8df6
+    - https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada25224ba04261310c41
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-120666
+    - https://openssl-library.org/news/secadv/20261201.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-120666
+    PublishedDate: '2026-12-01T17:17:20.363Z'
+    LastModifiedDate: '2026-12-01T17:17:20.363Z'
   - VulnerabilityID: CVE-2026-121482
     PkgID: libssl3@3.5.8-r0
     PkgName: libssl3
@@ -1827,70 +1917,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-88823
     PublishedDate: '2026-11-10T19:21:34.847Z'
     LastModifiedDate: '2026-11-16T20:19:17.89Z'
-  - VulnerabilityID: CVE-2026-120666
-    PkgID: libssl3@3.5.8-r0
-    PkgName: libssl3
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/libssl3@3.5.8-r0?arch=x86_64&distro=3.24.2
-      UID: 6a7342e4ca9c5067
-    InstalledVersion: 3.5.8-r0
-    FixedVersion: 3.5.10-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:e2de96513ba9eb53b431787ec8a65cdde380ac4772a3e4c4b714dcfde2a102b5
-      DiffID: sha256:74d97c428c51a828f9051a7a40a53ff1fc99e54fc30323ce36760701b0b7f711
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120666
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:c2614bb0da5b10471f480d1d28d848c1ca7bdcc205e828a006f5802e1ad747fe
-    Title: '[AES-SIV Silently Ignores Additional Authenticated Data Supplied After Plaintext]'
-    Description: |-
-      Issue summary: An application that passes additional authenticated data to
-      EVP_EncryptUpdate() or EVP_DecryptUpdate() after the plaintext when using
-      AES-SIV may have that data excluded from authentication, while the call still
-      reports success.
-
-      Impact summary: Data an application intended to authenticate within a message
-      is silently left unauthenticated. An attacker can forge the AAD in messages
-      sent or received by such an application.
-
-      CWE: CWE-345: Insufficient Verification of Data Authenticity
-
-      Description: AES-SIV in the default provider is an AEAD mode, and
-      EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to fold every piece
-      of additional authenticated data (AAD) into the S2V state before the tag is
-      computed. When an application supplies AAD after the plaintext,
-      aes_siv_cipher() still hands it to ossl_siv128_aad(), but the tag has already
-      been computed and that state is never read again. The call returns success and
-      leaves nothing on the error queue.
-
-      Only applications that use AES-SIV through the default provider and pass AAD
-      in that order are exposed. The usual sequence, setting the tag and supplying
-      AAD before the ciphertext, is unaffected, and OpenSSL's own TLS, QUIC and CMS
-      implementations do not use AES-SIV this way. Other AEAD ciphers either reject
-      late AAD or authenticate it.
-
-      A signer that supplies AAD after the plaintext produces a tag covering only
-      the AAD sent before it, so an attacker can drop the later AAD and the message
-      still verifies. The severity is Low because the flaw depends on an unusual
-      call order chosen by the application.
-
-      FIPS impact: no
-      The AES-SIV algorithms are not FIPS validated.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-345
-    References:
-    - https://github.com/advisories/GHSA-jmxr-64pp-4vfg
-    - https://github.com/openssl/openssl/commit/429ed93eed02e337ac260d45a583353edab40070
-    - https://github.com/openssl/openssl/commit/a35cd3a5625b83643e4896115683cc12f39a8df6
-    - https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada25224ba04261310c41
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-120666
-    - https://openssl-library.org/news/secadv/20261201.txt
-    PublishedDate: '2026-12-01T17:17:20.363Z'
-    LastModifiedDate: '2026-12-01T17:17:20.363Z'
   - VulnerabilityID: CVE-2026-107891
     PkgID: musl@1.2.6-r2
     PkgName: musl
@@ -2199,6 +2225,73 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-107496
     PublishedDate: '2026-11-10T19:18:02.583Z'
     LastModifiedDate: '2026-11-16T19:17:24.6Z'
+  - VulnerabilityID: CVE-2026-120666
+    PkgID: openssl@3.5.8-r0
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/openssl@3.5.8-r0?arch=x86_64&distro=3.24.2
+      UID: f1fee4f8876342c8
+    InstalledVersion: 3.5.8-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:f3e2eb3f4758f058ad81c38ff5aaf93c88d65d02e8c2db28bd96b8c42d2c0fbf
+      DiffID: sha256:7dc0a8014ae2ba40fe5bacf9b675dcd1d79d41b79922bcc928768cbd62601436
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120666
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:2531d4b9a869195c7b5bc48a271e230f0860106eda9ccc1af0e41f37fe6087cd
+    Title: 'Issue summary: An application that passes additional authenticated dat ...'
+    Description: |-
+      Issue summary: An application that passes additional authenticated data to
+      EVP_EncryptUpdate() or EVP_DecryptUpdate() after the plaintext when using
+      AES-SIV may have that data excluded from authentication, while the call still
+      reports success.
+
+      Impact summary: Data an application intended to authenticate within a message
+      is silently left unauthenticated. An attacker can forge the AAD in messages
+      sent or received by such an application.
+
+      CWE: CWE-345: Insufficient Verification of Data Authenticity
+
+      Description: AES-SIV in the default provider is an AEAD mode, and
+      EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to fold every piece
+      of additional authenticated data (AAD) into the S2V state before the tag is
+      computed. When an application supplies AAD after the plaintext,
+      aes_siv_cipher() still hands it to ossl_siv128_aad(), but the tag has already
+      been computed and that state is never read again. The call returns success and
+      leaves nothing on the error queue.
+
+      Only applications that use AES-SIV through the default provider and pass AAD
+      in that order are exposed. The usual sequence, setting the tag and supplying
+      AAD before the ciphertext, is unaffected, and OpenSSL's own TLS, QUIC and CMS
+      implementations do not use AES-SIV this way. Other AEAD ciphers either reject
+      late AAD or authenticate it.
+
+      A signer that supplies AAD after the plaintext produces a tag covering only
+      the AAD sent before it, so an attacker can drop the later AAD and the message
+      still verifies. The severity is Low because the flaw depends on an unusual
+      call order chosen by the application.
+
+      FIPS impact: no
+      The AES-SIV algorithms are not FIPS validated.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-345
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://github.com/advisories/GHSA-jmxr-64pp-4vfg
+    - https://github.com/openssl/openssl/commit/429ed93eed02e337ac260d45a583353edab40070
+    - https://github.com/openssl/openssl/commit/a35cd3a5625b83643e4896115683cc12f39a8df6
+    - https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada25224ba04261310c41
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-120666
+    - https://openssl-library.org/news/secadv/20261201.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-120666
+    PublishedDate: '2026-12-01T17:17:20.363Z'
+    LastModifiedDate: '2026-12-01T17:17:20.363Z'
   - VulnerabilityID: CVE-2026-121482
     PkgID: openssl@3.5.8-r0
     PkgName: openssl
@@ -2820,70 +2913,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-88823
     PublishedDate: '2026-11-10T19:21:34.847Z'
     LastModifiedDate: '2026-11-16T20:19:17.89Z'
-  - VulnerabilityID: CVE-2026-120666
-    PkgID: openssl@3.5.8-r0
-    PkgName: openssl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/openssl@3.5.8-r0?arch=x86_64&distro=3.24.2
-      UID: f1fee4f8876342c8
-    InstalledVersion: 3.5.8-r0
-    FixedVersion: 3.5.10-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:f3e2eb3f4758f058ad81c38ff5aaf93c88d65d02e8c2db28bd96b8c42d2c0fbf
-      DiffID: sha256:7dc0a8014ae2ba40fe5bacf9b675dcd1d79d41b79922bcc928768cbd62601436
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120666
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:2531d4b9a869195c7b5bc48a271e230f0860106eda9ccc1af0e41f37fe6087cd
-    Title: '[AES-SIV Silently Ignores Additional Authenticated Data Supplied After Plaintext]'
-    Description: |-
-      Issue summary: An application that passes additional authenticated data to
-      EVP_EncryptUpdate() or EVP_DecryptUpdate() after the plaintext when using
-      AES-SIV may have that data excluded from authentication, while the call still
-      reports success.
-
-      Impact summary: Data an application intended to authenticate within a message
-      is silently left unauthenticated. An attacker can forge the AAD in messages
-      sent or received by such an application.
-
-      CWE: CWE-345: Insufficient Verification of Data Authenticity
-
-      Description: AES-SIV in the default provider is an AEAD mode, and
-      EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to fold every piece
-      of additional authenticated data (AAD) into the S2V state before the tag is
-      computed. When an application supplies AAD after the plaintext,
-      aes_siv_cipher() still hands it to ossl_siv128_aad(), but the tag has already
-      been computed and that state is never read again. The call returns success and
-      leaves nothing on the error queue.
-
-      Only applications that use AES-SIV through the default provider and pass AAD
-      in that order are exposed. The usual sequence, setting the tag and supplying
-      AAD before the ciphertext, is unaffected, and OpenSSL's own TLS, QUIC and CMS
-      implementations do not use AES-SIV this way. Other AEAD ciphers either reject
-      late AAD or authenticate it.
-
-      A signer that supplies AAD after the plaintext produces a tag covering only
-      the AAD sent before it, so an attacker can drop the later AAD and the message
-      still verifies. The severity is Low because the flaw depends on an unusual
-      call order chosen by the application.
-
-      FIPS impact: no
-      The AES-SIV algorithms are not FIPS validated.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-345
-    References:
-    - https://github.com/advisories/GHSA-jmxr-64pp-4vfg
-    - https://github.com/openssl/openssl/commit/429ed93eed02e337ac260d45a583353edab40070
-    - https://github.com/openssl/openssl/commit/a35cd3a5625b83643e4896115683cc12f39a8df6
-    - https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada25224ba04261310c41
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-120666
-    - https://openssl-library.org/news/secadv/20261201.txt
-    PublishedDate: '2026-12-01T17:17:20.363Z'
-    LastModifiedDate: '2026-12-01T17:17:20.363Z'
   - VulnerabilityID: CVE-2026-88964
     PkgID: openvpn@2.7.7-r0
     PkgName: openvpn
@@ -3042,15 +3071,25 @@
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
     Fingerprint: sha256:6cb3ff143d0de67d1018a95053cc1f82b5c3ec1e3b41220072b36cda409b28e9
+    Title: 'busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root'
     Description: Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox httpd without an explicit document root or reduced-privilege user when HTTPD_OPTS is unset. In the validated standard OpenRC boot path, the service runs as UID/GID 0 with / as its working directory and listens on port 80. Because BusyBox uses its current directory as the default HTTP home, an unauthenticated network client can retrieve URL-addressable files and special filesystem objects that the root process can open.
-    Severity: UNKNOWN
+    Severity: HIGH
     CweIDs:
     - CWE-552
+    VendorSeverity:
+      redhat: 3
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 7.5
     References:
+    - https://access.redhat.com/security/cve/CVE-2026-140044
     - https://fluidattacks.com/advisories/pulp
     - https://gitlab.alpinelinux.org/alpine/aports/-/blob/06463674236653aa3ba0795479b04675c29e668c/main/busybox/httpd.initd
     - https://gitlab.alpinelinux.org/alpine/aports/-/commit/670c4c332e98ff2e88db95867c088c82161d1cf5
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-140044
     - https://pkgs.alpinelinux.org/package/edge/main/x86_64/busybox-extras-openrc
+    - https://www.cve.org/CVERecord?id=CVE-2026-140044
     PublishedDate: '2026-12-01T18:17:26.577Z'
     LastModifiedDate: '2026-12-01T22:17:59.123Z'
   - VulnerabilityID: CVE-2026-85091
