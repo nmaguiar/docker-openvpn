@@ -181,9 +181,15 @@ OVPN_SERVER=192.168.255.0/24
 OVPN_SERVER_URL=''
 OVPN_SNDBUF=''
 OVPN_TLS_CIPHER=''
+OVPN_TLS_GROUPS=''
 
 # Import existing configuration if present
-[ -r "$OVPN_ENV" ] && source "$OVPN_ENV"
+if [ -r "$OVPN_ENV" ]; then
+    source "$OVPN_ENV"
+else
+    # OpenSSL tries the hybrid group before the classical fallback group list.
+    OVPN_TLS_GROUPS='X25519MLKEM768/X25519:prime256v1:secp384r1'
+fi
 previous_profile=$OVPN_PROFILE
 cipher_explicit=0
 
@@ -304,6 +310,15 @@ while getopts ":a:e:E:C:T:r:s:du:bcp:n:k:DNm:f:tz2LB:FM:R:O:I:" opt; do
             exit 1
             ;;
     esac
+done
+
+# Let raw server directives supply their own TLS policy without a duplicate.
+tls_groups=$OVPN_TLS_GROUPS
+for extra in "${OVPN_EXTRA_SERVER_CONFIG[@]}"; do
+    if printf '%s\n' "$extra" | grep -Eq "^[[:space:]]*['\"]?(--)?tls-groups([[:space:]'\"]|$)"; then
+        tls_groups=''
+        break
+    fi
 done
 
 # Validate before replacing any persisted configuration. Profile selection is
@@ -435,6 +450,7 @@ else
 fi
 
 [ -n "$OVPN_TLS_CIPHER" ] && echo "tls-cipher $OVPN_TLS_CIPHER" >> "$conf"
+[ -n "$tls_groups" ] && echo "tls-groups $tls_groups" >> "$conf"
 [ -n "$OVPN_CIPHER" ] && echo "data-ciphers $OVPN_CIPHER" >> "$conf"
 [ -n "$OVPN_AUTH" ] && echo "auth $OVPN_AUTH" >> "$conf"
 

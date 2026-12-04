@@ -7,7 +7,8 @@ FROM alpine:latest
 LABEL maintainer="Nuno Aguiar <nmaguiar@gmail.com>"
 
 # Using stable repo except pamtester
-RUN apk add --no-cache --update openvpn iptables bash easy-rsa openvpn-auth-pam google-authenticator libqrencode && \
+RUN apk add --no-cache --update openvpn openssl iptables bash easy-rsa openvpn-auth-pam google-authenticator libqrencode && \
+    openssl list -tls1_3 -tls-groups | tr ':' '\n' | grep -Fx X25519MLKEM768 && \
     ln -s /usr/share/easy-rsa/easyrsa /usr/local/bin && \
     echo "http://dl-cdn.alpinelinux.org/alpine/edge/testing/" >> /etc/apk/repositories && \
     apk add --no-cache --update pamtester && \

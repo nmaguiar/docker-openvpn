@@ -40,8 +40,16 @@ jobs:
           PROTOCOL: ${{ matrix.protocol }}
           PROFILE: ${{ matrix.profile }}
           AUTH: ${{ matrix.auth }}
+          E2E_EXPECT_TLS_GROUP: X25519MLKEM768
           E2E_LOG_DIR: ${{ runner.temp }}/openvpn-e2e-logs
         run: bash test/e2e.sh openvpn:e2e "$PROTOCOL" "$PROFILE" "$AUTH"
+      - name: Test classical TLS fallback
+        if: matrix.protocol == 'udp' && matrix.profile == 'legacy' && matrix.auth == 'certificate'
+        env:
+          E2E_CLIENT_TLS_GROUPS: X25519
+          E2E_EXPECT_TLS_GROUP: X25519
+          E2E_LOG_DIR: ${{ runner.temp }}/openvpn-e2e-logs/classical
+        run: bash test/e2e.sh openvpn:e2e udp
       - name: Test configuration profiles
         run: docker run --rm -v "$PWD/test:/tests:ro" openvpn:e2e bash /tests/config-profiles.sh
       - name: Test security boundaries

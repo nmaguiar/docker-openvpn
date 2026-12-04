@@ -44,6 +44,14 @@ bash test/e2e.sh openvpn:e2e tcp
 bash test/e2e.sh openvpn:e2e udp legacy otp
 ```
 
+To assert the negotiated TLS 1.3 group and exercise classical fallback:
+
+```sh
+E2E_EXPECT_TLS_GROUP=X25519MLKEM768 bash test/e2e.sh openvpn:e2e udp
+E2E_CLIENT_TLS_GROUPS=X25519 E2E_EXPECT_TLS_GROUP=X25519 \
+  bash test/e2e.sh openvpn:e2e udp
+```
+
 Logs default to `e2e-logs/<unique-test-id>/`; set `E2E_LOG_DIR` to override the
 destination.
 

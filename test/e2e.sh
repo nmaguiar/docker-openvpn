@@ -144,6 +144,9 @@ fi
 # The client receives only its exported profile, never the server's PKI volume.
 client_args=(--config /tmp/client.ovpn)
 if [ "$auth" == otp ]; then client_args+=(--auth-user-pass /tmp/client.auth); fi
+if [ -n "${E2E_CLIENT_TLS_GROUPS:-}" ]; then
+    client_args+=(--tls-groups "$E2E_CLIENT_TLS_GROUPS")
+fi
 docker create --name "$client" --network "$network" \
     --cap-add NET_ADMIN --device /dev/net/tun "$image" \
     openvpn "${client_args[@]}" >/dev/null
@@ -151,6 +154,14 @@ docker cp "$workdir/client.ovpn" "$client:/tmp/client.ovpn"
 if [ "$auth" == otp ]; then docker cp "$workdir/client.auth" "$client:/tmp/client.auth"; fi
 docker start "$client" >/dev/null
 wait_for_vpn "$client"
+
+if [ -n "${E2E_EXPECT_TLS_GROUP:-}" ]; then
+    echo "Checking negotiated TLS 1.3 group $E2E_EXPECT_TLS_GROUP"
+    docker logs "$server" 2>&1 | awk -v expected="$E2E_EXPECT_TLS_GROUP" '
+        /Control Channel: TLSv1\.3, .*key agreement: / { negotiated = $NF }
+        END { exit (tolower(negotiated) != tolower(expected)) }
+    '
+fi
 
 echo "Checking bidirectional traffic to the server through tun0"
 docker exec "$client" ping -I tun0 -c 3 -W 5 192.168.255.1
