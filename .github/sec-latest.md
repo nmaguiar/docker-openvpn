@@ -204,7 +204,95 @@
                         │     │                  https://www.openwall.com/lists/musl/2026/10/21/1              
                         │     ├ PublishedDate   : 2026-11-05T16:17:32.15Z 
                         │     ╰ LastModifiedDate: 2026-11-12T22:09:39.233Z 
-                        ├ [4] ╭ VulnerabilityID : CVE-2026-140044 
+                        ├ [4] ╭ VulnerabilityID : CVE-2026-142094 
+                        │     ├ PkgID           : openvpn@2.7.9-r0 
+                        │     ├ PkgName         : openvpn 
+                        │     ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openvpn@2.7.9-r0?arch=x86_64&distro=3.2
+                        │     │                  │       4.4 
+                        │     │                  ╰ UID : e673e8fdf6454291 
+                        │     ├ InstalledVersion: 2.7.9-r0 
+                        │     ├ FixedVersion    : 2.7.10-r0 
+                        │     ├ Status          : fixed 
+                        │     ├ Layer            ╭ Digest: sha256:50954fa9527350e40cf17bcd7a0554a45278236c72677
+                        │     │                  │         c9c1e568e19030c43ad 
+                        │     │                  ╰ DiffID: sha256:2e99a0d5c2ba187c3f7ee1685e3588c9b3cccee1262bb
+                        │     │                            c37e52ebe31aa10fda1 
+                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-142094 
+                        │     ├ DataSource       ╭ ID  : alpine 
+                        │     │                  ├ Name: Alpine Secdb 
+                        │     │                  ╰ URL : https://secdb.alpinelinux.org/ 
+                        │     ├ Fingerprint     : sha256:0ee97898b8728d86cffdeceb92f9146f2aa92aabbe78ed68610202
+                        │     │                   a5bb03c5ee 
+                        │     ├ Title           : Title Not Available 
+                        │     ├ Description     : Description Not Available 
+                        │     ╰ Severity        : UNKNOWN 
+                        ├ [5] ╭ VulnerabilityID : CVE-2026-142125 
+                        │     ├ PkgID           : openvpn@2.7.9-r0 
+                        │     ├ PkgName         : openvpn 
+                        │     ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openvpn@2.7.9-r0?arch=x86_64&distro=3.2
+                        │     │                  │       4.4 
+                        │     │                  ╰ UID : e673e8fdf6454291 
+                        │     ├ InstalledVersion: 2.7.9-r0 
+                        │     ├ FixedVersion    : 2.7.10-r0 
+                        │     ├ Status          : fixed 
+                        │     ├ Layer            ╭ Digest: sha256:50954fa9527350e40cf17bcd7a0554a45278236c72677
+                        │     │                  │         c9c1e568e19030c43ad 
+                        │     │                  ╰ DiffID: sha256:2e99a0d5c2ba187c3f7ee1685e3588c9b3cccee1262bb
+                        │     │                            c37e52ebe31aa10fda1 
+                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-142125 
+                        │     ├ DataSource       ╭ ID  : alpine 
+                        │     │                  ├ Name: Alpine Secdb 
+                        │     │                  ╰ URL : https://secdb.alpinelinux.org/ 
+                        │     ├ Fingerprint     : sha256:0277dc34634884ece16a2bc3667908ed55ade4c3956af866f2570d
+                        │     │                   014a6bf07e 
+                        │     ├ Title           : Title Not Available 
+                        │     ├ Description     : Description Not Available 
+                        │     ╰ Severity        : UNKNOWN 
+                        ├ [6] ╭ VulnerabilityID : CVE-2026-142094 
+                        │     ├ PkgID           : openvpn-auth-pam@2.7.9-r0 
+                        │     ├ PkgName         : openvpn-auth-pam 
+                        │     ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openvpn-auth-pam@2.7.9-r0?arch=x86_64&d
+                        │     │                  │       istro=3.24.4 
+                        │     │                  ╰ UID : d685e9a83383cc8a 
+                        │     ├ InstalledVersion: 2.7.9-r0 
+                        │     ├ FixedVersion    : 2.7.10-r0 
+                        │     ├ Status          : fixed 
+                        │     ├ Layer            ╭ Digest: sha256:50954fa9527350e40cf17bcd7a0554a45278236c72677
+                        │     │                  │         c9c1e568e19030c43ad 
+                        │     │                  ╰ DiffID: sha256:2e99a0d5c2ba187c3f7ee1685e3588c9b3cccee1262bb
+                        │     │                            c37e52ebe31aa10fda1 
+                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-142094 
+                        │     ├ DataSource       ╭ ID  : alpine 
+                        │     │                  ├ Name: Alpine Secdb 
+                        │     │                  ╰ URL : https://secdb.alpinelinux.org/ 
+                        │     ├ Fingerprint     : sha256:49ce25e8e00d5bed829b4b19c6a514df2c40c8b32528363f5735ca
+                        │     │                   ea4c132d9e 
+                        │     ├ Title           : Title Not Available 
+                        │     ├ Description     : Description Not Available 
+                        │     ╰ Severity        : UNKNOWN 
+                        ├ [7] ╭ VulnerabilityID : CVE-2026-142125 
+                        │     ├ PkgID           : openvpn-auth-pam@2.7.9-r0 
+                        │     ├ PkgName         : openvpn-auth-pam 
+                        │     ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openvpn-auth-pam@2.7.9-r0?arch=x86_64&d
+                        │     │                  │       istro=3.24.4 
+                        │     │                  ╰ UID : d685e9a83383cc8a 
+                        │     ├ InstalledVersion: 2.7.9-r0 
+                        │     ├ FixedVersion    : 2.7.10-r0 
+                        │     ├ Status          : fixed 
+                        │     ├ Layer            ╭ Digest: sha256:50954fa9527350e40cf17bcd7a0554a45278236c72677
+                        │     │                  │         c9c1e568e19030c43ad 
+                        │     │                  ╰ DiffID: sha256:2e99a0d5c2ba187c3f7ee1685e3588c9b3cccee1262bb
+                        │     │                            c37e52ebe31aa10fda1 
+                        │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-142125 
+                        │     ├ DataSource       ╭ ID  : alpine 
+                        │     │                  ├ Name: Alpine Secdb 
+                        │     │                  ╰ URL : https://secdb.alpinelinux.org/ 
+                        │     ├ Fingerprint     : sha256:5f3ad511ee955cb22ea20c216079122d742e376f35d05a86e660fe
+                        │     │                   e76ef4d178 
+                        │     ├ Title           : Title Not Available 
+                        │     ├ Description     : Description Not Available 
+                        │     ╰ Severity        : UNKNOWN 
+                        ├ [8] ╭ VulnerabilityID : CVE-2026-140044 
                         │     ├ PkgID           : ssl_client@1.37.0-r31 
                         │     ├ PkgName         : ssl_client 
                         │     ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64&distr
@@ -257,7 +345,7 @@
                         │     │                  https://www.cve.org/CVERecord?id=CVE-2026-140044              
                         │     ├ PublishedDate   : 2026-12-01T18:17:26.577Z 
                         │     ╰ LastModifiedDate: 2026-12-01T22:17:59.123Z 
-                        ╰ [5] ╭ VulnerabilityID : CVE-2026-4738 
+                        ╰ [9] ╭ VulnerabilityID : CVE-2026-4738 
                               ├ PkgID           : zlib@1.3.2-r1 
                               ├ PkgName         : zlib 
                               ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/zlib@1.3.2-r1?arch=x86_64&distro=3.24.4 
