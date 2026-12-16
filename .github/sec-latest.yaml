@@ -177,9 +177,25 @@
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
     Fingerprint: sha256:0ee97898b8728d86cffdeceb92f9146f2aa92aabbe78ed68610202a5bb03c5ee
-    Title: Title Not Available
-    Description: Description Not Available
-    Severity: UNKNOWN
+    Title: 'openvpn: OpenVPN: Denial of Service via crafted UDP packet with improper source address'
+    Description: OpenVPN version 2.4.0 through 2.7.9 allows adjacent-network attackers to cause a denial of service via a crafted UDP datagram using an improper source address.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    - CWE-617
+    VendorSeverity:
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-142094
+    - https://community.openvpn.net/Security%20Announcements/CVE-2026-142094
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-142094
+    - https://www.cve.org/CVERecord?id=CVE-2026-142094
+    PublishedDate: '2026-12-14T15:18:02.913Z'
+    LastModifiedDate: '2026-12-14T15:18:02.913Z'
   - VulnerabilityID: CVE-2026-142125
     PkgID: openvpn@2.7.9-r0
     PkgName: openvpn
@@ -198,9 +214,16 @@
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
     Fingerprint: sha256:0277dc34634884ece16a2bc3667908ed55ade4c3956af866f2570d014a6bf07e
-    Title: Title Not Available
-    Description: Description Not Available
+    Title: Improper privilege management in the DNS script hook handling in OpenV ...
+    Description: Improper privilege management in the DNS script hook handling in OpenVPN 2.7_alpha1 through 2.7.9 on POSIX platforms allows local unprivileged users to execute arbitrary code with elevated privileges via a crafted temporary file.
     Severity: UNKNOWN
+    CweIDs:
+    - CWE-501
+    - CWE-829
+    References:
+    - https://community.openvpn.net/Security%20Announcements/CVE-2026-142125
+    PublishedDate: '2026-12-14T15:18:03.063Z'
+    LastModifiedDate: '2026-12-15T06:20:25.43Z'
   - VulnerabilityID: CVE-2026-142094
     PkgID: openvpn-auth-pam@2.7.9-r0
     PkgName: openvpn-auth-pam
@@ -219,9 +242,25 @@
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
     Fingerprint: sha256:49ce25e8e00d5bed829b4b19c6a514df2c40c8b32528363f5735caea4c132d9e
-    Title: Title Not Available
-    Description: Description Not Available
-    Severity: UNKNOWN
+    Title: 'openvpn: OpenVPN: Denial of Service via crafted UDP packet with improper source address'
+    Description: OpenVPN version 2.4.0 through 2.7.9 allows adjacent-network attackers to cause a denial of service via a crafted UDP datagram using an improper source address.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    - CWE-617
+    VendorSeverity:
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-142094
+    - https://community.openvpn.net/Security%20Announcements/CVE-2026-142094
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-142094
+    - https://www.cve.org/CVERecord?id=CVE-2026-142094
+    PublishedDate: '2026-12-14T15:18:02.913Z'
+    LastModifiedDate: '2026-12-14T15:18:02.913Z'
   - VulnerabilityID: CVE-2026-142125
     PkgID: openvpn-auth-pam@2.7.9-r0
     PkgName: openvpn-auth-pam
@@ -240,9 +279,16 @@
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
     Fingerprint: sha256:5f3ad511ee955cb22ea20c216079122d742e376f35d05a86e660fee76ef4d178
-    Title: Title Not Available
-    Description: Description Not Available
+    Title: Improper privilege management in the DNS script hook handling in OpenV ...
+    Description: Improper privilege management in the DNS script hook handling in OpenVPN 2.7_alpha1 through 2.7.9 on POSIX platforms allows local unprivileged users to execute arbitrary code with elevated privileges via a crafted temporary file.
     Severity: UNKNOWN
+    CweIDs:
+    - CWE-501
+    - CWE-829
+    References:
+    - https://community.openvpn.net/Security%20Announcements/CVE-2026-142125
+    PublishedDate: '2026-12-14T15:18:03.063Z'
+    LastModifiedDate: '2026-12-15T06:20:25.43Z'
   - VulnerabilityID: CVE-2026-140044
     PkgID: ssl_client@1.37.0-r31
     PkgName: ssl_client
