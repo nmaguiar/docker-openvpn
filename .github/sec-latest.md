@@ -38,7 +38,8 @@
                         │      ├ CweIDs                  
                         │      │                  ───────
                         │      │                  CWE-787
-                        │      ├ VendorSeverity   ─ redhat: 3 
+                        │      ├ VendorSeverity   ╭ redhat: 3 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -133,7 +134,8 @@
                         │      │                  CWE-125
                         │      │                  CWE-122
                         │      ├ VendorSeverity   ╭ azure : 3 
-                        │      │                  ╰ redhat: 3 
+                        │      │                  ├ redhat: 3 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -179,7 +181,8 @@
                         │      │                  ───────
                         │      │                  CWE-416
                         │      ├ VendorSeverity   ╭ azure : 2 
-                        │      │                  ╰ redhat: 2 
+                        │      │                  ├ redhat: 2 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -225,7 +228,8 @@
                         │      │                  CWE-674
                         │      │                  CWE-122
                         │      ├ VendorSeverity   ╭ azure : 3 
-                        │      │                  ╰ redhat: 2 
+                        │      │                  ├ redhat: 2 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 5.5 
@@ -333,7 +337,8 @@
                         │      ├ CweIDs                  
                         │      │                  ───────
                         │      │                  CWE-787
-                        │      ├ VendorSeverity   ─ redhat: 3 
+                        │      ├ VendorSeverity   ╭ redhat: 3 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -428,7 +433,8 @@
                         │      │                  CWE-125
                         │      │                  CWE-122
                         │      ├ VendorSeverity   ╭ azure : 3 
-                        │      │                  ╰ redhat: 3 
+                        │      │                  ├ redhat: 3 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -474,7 +480,8 @@
                         │      │                  ───────
                         │      │                  CWE-416
                         │      ├ VendorSeverity   ╭ azure : 2 
-                        │      │                  ╰ redhat: 2 
+                        │      │                  ├ redhat: 2 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -520,7 +527,8 @@
                         │      │                  CWE-674
                         │      │                  CWE-122
                         │      ├ VendorSeverity   ╭ azure : 3 
-                        │      │                  ╰ redhat: 2 
+                        │      │                  ├ redhat: 2 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 5.5 
@@ -725,7 +733,7 @@
                         │      │                  https://community.openvpn.net/Security%20Announcements/CVE-20
                         │      │                  26-142125                                                    
                         │      ├ PublishedDate   : 2026-12-14T15:18:03.063Z 
-                        │      ╰ LastModifiedDate: 2026-12-15T06:20:25.43Z 
+                        │      ╰ LastModifiedDate: 2026-12-18T17:10:54.11Z 
                         ├ [15] ╭ VulnerabilityID : CVE-2026-142094 
                         │      ├ PkgID           : openvpn@2.7.9-r0 
                         │      ├ PkgName         : openvpn 
@@ -756,7 +764,8 @@
                         │      │                  CWE-476
                         │      │                  CWE-617
                         │      ├ VendorSeverity   ╭ amazon: 3 
-                        │      │                  ╰ redhat: 2 
+                        │      │                  ├ redhat: 2 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 6.5 
@@ -769,7 +778,7 @@
                         │      │                                                                               
                         │      │                  https://www.cve.org/CVERecord?id=CVE-2026-142094             
                         │      ├ PublishedDate   : 2026-12-14T15:18:02.913Z 
-                        │      ╰ LastModifiedDate: 2026-12-14T15:18:02.913Z 
+                        │      ╰ LastModifiedDate: 2026-12-18T17:10:54.11Z 
                         ├ [16] ╭ VulnerabilityID : CVE-2026-142125 
                         │      ├ PkgID           : openvpn-auth-pam@2.7.9-r0 
                         │      ├ PkgName         : openvpn-auth-pam 
@@ -807,7 +816,7 @@
                         │      │                  https://community.openvpn.net/Security%20Announcements/CVE-20
                         │      │                  26-142125                                                    
                         │      ├ PublishedDate   : 2026-12-14T15:18:03.063Z 
-                        │      ╰ LastModifiedDate: 2026-12-15T06:20:25.43Z 
+                        │      ╰ LastModifiedDate: 2026-12-18T17:10:54.11Z 
                         ├ [17] ╭ VulnerabilityID : CVE-2026-142094 
                         │      ├ PkgID           : openvpn-auth-pam@2.7.9-r0 
                         │      ├ PkgName         : openvpn-auth-pam 
@@ -838,7 +847,8 @@
                         │      │                  CWE-476
                         │      │                  CWE-617
                         │      ├ VendorSeverity   ╭ amazon: 3 
-                        │      │                  ╰ redhat: 2 
+                        │      │                  ├ redhat: 2 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 6.5 
@@ -851,7 +861,7 @@
                         │      │                                                                               
                         │      │                  https://www.cve.org/CVERecord?id=CVE-2026-142094             
                         │      ├ PublishedDate   : 2026-12-14T15:18:02.913Z 
-                        │      ╰ LastModifiedDate: 2026-12-14T15:18:02.913Z 
+                        │      ╰ LastModifiedDate: 2026-12-18T17:10:54.11Z 
                         ├ [18] ╭ VulnerabilityID : CVE-2026-124747 
                         │      ├ PkgID           : ssl_client@1.37.0-r31 
                         │      ├ PkgName         : ssl_client 
@@ -887,7 +897,8 @@
                         │      ├ CweIDs                  
                         │      │                  ───────
                         │      │                  CWE-787
-                        │      ├ VendorSeverity   ─ redhat: 3 
+                        │      ├ VendorSeverity   ╭ redhat: 3 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -982,7 +993,8 @@
                         │      │                  CWE-125
                         │      │                  CWE-122
                         │      ├ VendorSeverity   ╭ azure : 3 
-                        │      │                  ╰ redhat: 3 
+                        │      │                  ├ redhat: 3 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -1028,7 +1040,8 @@
                         │      │                  ───────
                         │      │                  CWE-416
                         │      ├ VendorSeverity   ╭ azure : 2 
-                        │      │                  ╰ redhat: 2 
+                        │      │                  ├ redhat: 2 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -1074,7 +1087,8 @@
                         │      │                  CWE-674
                         │      │                  CWE-122
                         │      ├ VendorSeverity   ╭ azure : 3 
-                        │      │                  ╰ redhat: 2 
+                        │      │                  ├ redhat: 2 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 5.5 
