@@ -28,6 +28,7 @@
     - CWE-787
     VendorSeverity:
       redhat: 3
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H
@@ -77,7 +78,7 @@
     - https://pkgs.alpinelinux.org/package/edge/main/x86_64/busybox-extras-openrc
     - https://www.cve.org/CVERecord?id=CVE-2026-140044
     PublishedDate: '2026-12-01T18:17:26.577Z'
-    LastModifiedDate: '2026-12-01T22:17:59.123Z'
+    LastModifiedDate: '2026-12-18T23:22:45.91Z'
   - VulnerabilityID: CVE-2026-38754
     PkgID: busybox@1.37.0-r31
     PkgName: busybox
@@ -105,6 +106,7 @@
     VendorSeverity:
       azure: 3
       redhat: 3
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
@@ -144,6 +146,7 @@
     VendorSeverity:
       azure: 2
       redhat: 2
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
@@ -184,6 +187,7 @@
     VendorSeverity:
       azure: 3
       redhat: 2
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
@@ -264,6 +268,7 @@
     - CWE-787
     VendorSeverity:
       redhat: 3
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H
@@ -313,7 +318,7 @@
     - https://pkgs.alpinelinux.org/package/edge/main/x86_64/busybox-extras-openrc
     - https://www.cve.org/CVERecord?id=CVE-2026-140044
     PublishedDate: '2026-12-01T18:17:26.577Z'
-    LastModifiedDate: '2026-12-01T22:17:59.123Z'
+    LastModifiedDate: '2026-12-18T23:22:45.91Z'
   - VulnerabilityID: CVE-2026-38754
     PkgID: busybox-binsh@1.37.0-r31
     PkgName: busybox-binsh
@@ -341,6 +346,7 @@
     VendorSeverity:
       azure: 3
       redhat: 3
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
@@ -380,6 +386,7 @@
     VendorSeverity:
       azure: 2
       redhat: 2
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
@@ -420,6 +427,7 @@
     VendorSeverity:
       azure: 3
       redhat: 2
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
@@ -582,7 +590,7 @@
     References:
     - https://community.openvpn.net/Security%20Announcements/CVE-2026-142125
     PublishedDate: '2026-12-14T15:18:03.063Z'
-    LastModifiedDate: '2026-12-15T06:20:25.43Z'
+    LastModifiedDate: '2026-12-18T17:10:54.11Z'
   - VulnerabilityID: CVE-2026-142094
     PkgID: openvpn@2.7.9-r0
     PkgName: openvpn
@@ -610,6 +618,7 @@
     VendorSeverity:
       amazon: 3
       redhat: 2
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
@@ -620,7 +629,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-142094
     - https://www.cve.org/CVERecord?id=CVE-2026-142094
     PublishedDate: '2026-12-14T15:18:02.913Z'
-    LastModifiedDate: '2026-12-14T15:18:02.913Z'
+    LastModifiedDate: '2026-12-18T17:10:54.11Z'
   - VulnerabilityID: CVE-2026-142125
     PkgID: openvpn-auth-pam@2.7.9-r0
     PkgName: openvpn-auth-pam
@@ -650,7 +659,7 @@
     References:
     - https://community.openvpn.net/Security%20Announcements/CVE-2026-142125
     PublishedDate: '2026-12-14T15:18:03.063Z'
-    LastModifiedDate: '2026-12-15T06:20:25.43Z'
+    LastModifiedDate: '2026-12-18T17:10:54.11Z'
   - VulnerabilityID: CVE-2026-142094
     PkgID: openvpn-auth-pam@2.7.9-r0
     PkgName: openvpn-auth-pam
@@ -678,6 +687,7 @@
     VendorSeverity:
       amazon: 3
       redhat: 2
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
@@ -688,7 +698,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-142094
     - https://www.cve.org/CVERecord?id=CVE-2026-142094
     PublishedDate: '2026-12-14T15:18:02.913Z'
-    LastModifiedDate: '2026-12-14T15:18:02.913Z'
+    LastModifiedDate: '2026-12-18T17:10:54.11Z'
   - VulnerabilityID: CVE-2026-124747
     PkgID: ssl_client@1.37.0-r31
     PkgName: ssl_client
@@ -714,6 +724,7 @@
     - CWE-787
     VendorSeverity:
       redhat: 3
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H
@@ -763,7 +774,7 @@
     - https://pkgs.alpinelinux.org/package/edge/main/x86_64/busybox-extras-openrc
     - https://www.cve.org/CVERecord?id=CVE-2026-140044
     PublishedDate: '2026-12-01T18:17:26.577Z'
-    LastModifiedDate: '2026-12-01T22:17:59.123Z'
+    LastModifiedDate: '2026-12-18T23:22:45.91Z'
   - VulnerabilityID: CVE-2026-38754
     PkgID: ssl_client@1.37.0-r31
     PkgName: ssl_client
@@ -791,6 +802,7 @@
     VendorSeverity:
       azure: 3
       redhat: 3
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
@@ -830,6 +842,7 @@
     VendorSeverity:
       azure: 2
       redhat: 2
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
@@ -870,6 +883,7 @@
     VendorSeverity:
       azure: 3
       redhat: 2
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
