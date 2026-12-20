@@ -38,7 +38,8 @@
                         │      ├ CweIDs                  
                         │      │                  ───────
                         │      │                  CWE-787
-                        │      ├ VendorSeverity   ─ redhat: 3 
+                        │      ├ VendorSeverity   ╭ redhat: 3 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -79,7 +80,8 @@
                         │      │                  ───────
                         │      │                  CWE-416
                         │      ├ VendorSeverity   ╭ azure : 2 
-                        │      │                  ╰ redhat: 2 
+                        │      │                  ├ redhat: 2 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -125,7 +127,8 @@
                         │      │                  CWE-674
                         │      │                  CWE-122
                         │      ├ VendorSeverity   ╭ azure : 3 
-                        │      │                  ╰ redhat: 2 
+                        │      │                  ├ redhat: 2 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 5.5 
@@ -233,7 +236,8 @@
                         │      ├ CweIDs                  
                         │      │                  ───────
                         │      │                  CWE-787
-                        │      ├ VendorSeverity   ─ redhat: 3 
+                        │      ├ VendorSeverity   ╭ redhat: 3 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -274,7 +278,8 @@
                         │      │                  ───────
                         │      │                  CWE-416
                         │      ├ VendorSeverity   ╭ azure : 2 
-                        │      │                  ╰ redhat: 2 
+                        │      │                  ├ redhat: 2 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -320,7 +325,8 @@
                         │      │                  CWE-674
                         │      │                  CWE-122
                         │      ├ VendorSeverity   ╭ azure : 3 
-                        │      │                  ╰ redhat: 2 
+                        │      │                  ├ redhat: 2 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 5.5 
@@ -428,7 +434,8 @@
                         │      ├ CweIDs                  
                         │      │                  ───────
                         │      │                  CWE-787
-                        │      ├ VendorSeverity   ─ redhat: 3 
+                        │      ├ VendorSeverity   ╭ redhat: 3 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -469,7 +476,8 @@
                         │      │                  ───────
                         │      │                  CWE-416
                         │      ├ VendorSeverity   ╭ azure : 2 
-                        │      │                  ╰ redhat: 2 
+                        │      │                  ├ redhat: 2 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 7.5 
@@ -515,7 +523,8 @@
                         │      │                  CWE-674
                         │      │                  CWE-122
                         │      ├ VendorSeverity   ╭ azure : 3 
-                        │      │                  ╰ redhat: 2 
+                        │      │                  ├ redhat: 2 
+                        │      │                  ╰ ubuntu: 2 
                         │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N
                         │      │                           │           /A:H 
                         │      │                           ╰ V3Score : 5.5 
