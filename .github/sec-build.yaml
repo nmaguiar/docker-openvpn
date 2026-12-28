@@ -20,7 +20,7 @@
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:c4ebb93ac5b324d5a7a2812ee517b4eb4923183eb3af1d22f2eb833a317efeda
+    Fingerprint: sha256:b2695540c04763c860a842a09e40bf736c8fa98f01ee095125fa6c378c755e35
     Title: 'busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size'
     Description: A flaw was found in BusyBox. When resuming a download over File Transfer Protocol (FTP), the wget utility fails to verify that the resume offset does not exceed the file size reported by the server, resulting in an integer calculation error. A malicious FTP server or an on-path network attacker can exploit this issue by returning crafted file size metadata, triggering a heap-based buffer overflow with attacker-controlled data. Successful exploitation may allow an attacker to execute arbitrary code or crash the application, resulting in a denial of service (DoS).
     Severity: HIGH
@@ -57,7 +57,7 @@
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:ad7a626d03dc7a5b319c123d566d52af2270d6f1c8129eb697ec3d99e3b14d3f
+    Fingerprint: sha256:5b68dd2e1220d59829afe1c296d4899ecb87417391e041fa1959a9057b824c91
     Title: 'busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function'
     Description: A use-after-free in the awk_sub() function (editors/awk.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted AWK script.
     Severity: MEDIUM
@@ -97,7 +97,7 @@
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:78defc92d7f4839c4da8366d81040c340e8ae0bad91162e943772347e268afe8
+    Fingerprint: sha256:dbf384b87823ee73f740e8102487ae14e80d96658335df1ccdeeb444e74515e0
     Title: 'busybox: Busybox: Denial of Service via heap overflow in evalcommand() function'
     Description: A heap overflow in the evalcommand() function (shell/ash.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted input.
     Severity: MEDIUM
@@ -138,7 +138,7 @@
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:dcd1ce460bbf893b7b05065bdd26b92280039ddcffc47f4f64b70a9b9f4208d4
+    Fingerprint: sha256:aba842a375cea6804b3df871958aaddd370f227604251c66dc43d188313ef479
     Title: 'busybox: BusyBox wget: HTTP request-target allows header injection'
     Description: BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and other C0 control bytes in the HTTP request-target (path/query), allowing the request line to be split and attacker-controlled headers to be injected. To preserve the HTTP/1.1 request-line shape METHOD SP request-target SP HTTP/1.1, a raw space (0x20) in the request-target must also be rejected (clients should use %20).
     Severity: LOW
@@ -180,7 +180,7 @@
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:6299253ecfb8bfb2dde9e784b5e12ba3d0b9d3cfa2c1908f11f936358423b234
+    Fingerprint: sha256:a787f7caa341e3759377f1e45d8731a84938d17ccfd4e7e1d1adfcecc734ce12
     Title: 'busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size'
     Description: A flaw was found in BusyBox. When resuming a download over File Transfer Protocol (FTP), the wget utility fails to verify that the resume offset does not exceed the file size reported by the server, resulting in an integer calculation error. A malicious FTP server or an on-path network attacker can exploit this issue by returning crafted file size metadata, triggering a heap-based buffer overflow with attacker-controlled data. Successful exploitation may allow an attacker to execute arbitrary code or crash the application, resulting in a denial of service (DoS).
     Severity: HIGH
@@ -217,7 +217,7 @@
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:cf8c5fa17fbd22d3f19ddff0c4f6e44d8328cc75be85c3aab1fd09e8d7f41e17
+    Fingerprint: sha256:5ede9ee446954674198063df4f35d28f5367ccd547e4c1b884971b7c4cfb8f57
     Title: 'busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function'
     Description: A use-after-free in the awk_sub() function (editors/awk.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted AWK script.
     Severity: MEDIUM
@@ -257,7 +257,7 @@
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:5308f8c9f144506a9d13344e2466bf032cd4c6396f65b550e1cbae8374ad143a
+    Fingerprint: sha256:c9a77d786668a3c0c5775874fd9a7a9b2ae046bd3c83ba06c80e848544c6dbf7
     Title: 'busybox: Busybox: Denial of Service via heap overflow in evalcommand() function'
     Description: A heap overflow in the evalcommand() function (shell/ash.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted input.
     Severity: MEDIUM
@@ -298,7 +298,7 @@
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:6538e8f7a70f46b63c803b5f3b8329b84760014c84556e3940c6cadcd37ce447
+    Fingerprint: sha256:2afe4e90d3fa9466d1835f1daed198fd8b9d00df5a1a4c82f72032d7eca74a09
     Title: 'busybox: BusyBox wget: HTTP request-target allows header injection'
     Description: BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and other C0 control bytes in the HTTP request-target (path/query), allowing the request line to be split and attacker-controlled headers to be injected. To preserve the HTTP/1.1 request-line shape METHOD SP request-target SP HTTP/1.1, a raw space (0x20) in the request-target must also be rejected (clients should use %20).
     Severity: LOW
@@ -340,7 +340,7 @@
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:13cad9daec36268ebaca5b3f4a6e29b22633ed1ed63e87c20503c046fc26260e
+    Fingerprint: sha256:21c402e335fd2db8cbf3a826c004cb3373be77e603b80298c424d3c386019f89
     Title: 'busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size'
     Description: A flaw was found in BusyBox. When resuming a download over File Transfer Protocol (FTP), the wget utility fails to verify that the resume offset does not exceed the file size reported by the server, resulting in an integer calculation error. A malicious FTP server or an on-path network attacker can exploit this issue by returning crafted file size metadata, triggering a heap-based buffer overflow with attacker-controlled data. Successful exploitation may allow an attacker to execute arbitrary code or crash the application, resulting in a denial of service (DoS).
     Severity: HIGH
@@ -377,7 +377,7 @@
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:2d81d4c74059d2d7a4712c82c618bf465ac4fd5bc19f90c73b02646806230487
+    Fingerprint: sha256:dcb879c29c4d0babb405e3e708244d31e2d389193f75ca0ea4fd5a15099e24cc
     Title: 'busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function'
     Description: A use-after-free in the awk_sub() function (editors/awk.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted AWK script.
     Severity: MEDIUM
@@ -417,7 +417,7 @@
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:082045e956ca9fea51f9ca60b6bd28e4815de7d2aba7ca1dd09cd27f28d12b0a
+    Fingerprint: sha256:381bce90e876845069e93a5c0cdca07ad856d0796e5dea325ba6e291845eb935
     Title: 'busybox: Busybox: Denial of Service via heap overflow in evalcommand() function'
     Description: A heap overflow in the evalcommand() function (shell/ash.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted input.
     Severity: MEDIUM
@@ -458,7 +458,7 @@
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:4e6e8b961c905e7ce2cabab94c7a91039a3b40e8c56d6d1d83d35e3fcd7264c2
+    Fingerprint: sha256:8a953058dcdfbe6badaa34a9d3524d77729b383d0e6329edc8359938366da2ed
     Title: 'busybox: BusyBox wget: HTTP request-target allows header injection'
     Description: BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and other C0 control bytes in the HTTP request-target (path/query), allowing the request line to be split and attacker-controlled headers to be injected. To preserve the HTTP/1.1 request-line shape METHOD SP request-target SP HTTP/1.1, a raw space (0x20) in the request-target must also be rejected (clients should use %20).
     Severity: LOW
