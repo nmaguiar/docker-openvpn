@@ -20,8 +20,8 @@
                         │      ├ DataSource       ╭ ID  : alpine 
                         │      │                  ├ Name: Alpine Secdb 
                         │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-                        │      ├ Fingerprint     : sha256:c4ebb93ac5b324d5a7a2812ee517b4eb4923183eb3af1d22f2eb8
-                        │      │                   33a317efeda 
+                        │      ├ Fingerprint     : sha256:b2695540c04763c860a842a09e40bf736c8fa98f01ee095125fa6
+                        │      │                   c378c755e35 
                         │      ├ Title           : busybox: Heap buffer overflow in wget FTP resume when the
                         │      │                   resume offset exceeds the reported file size 
                         │      ├ Description     : A flaw was found in BusyBox. When resuming a download over
@@ -68,8 +68,8 @@
                         │      ├ DataSource       ╭ ID  : alpine 
                         │      │                  ├ Name: Alpine Secdb 
                         │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-                        │      ├ Fingerprint     : sha256:ad7a626d03dc7a5b319c123d566d52af2270d6f1c8129eb697ec3
-                        │      │                   d99e3b14d3f 
+                        │      ├ Fingerprint     : sha256:5b68dd2e1220d59829afe1c296d4899ecb87417391e041fa1959a
+                        │      │                   9057b824c91 
                         │      ├ Title           : busybox: Busybox: Denial of Service via crafted AWK script
                         │      │                   in awk_sub() function 
                         │      ├ Description     : A use-after-free in the awk_sub() function (editors/awk.c)
@@ -114,8 +114,8 @@
                         │      ├ DataSource       ╭ ID  : alpine 
                         │      │                  ├ Name: Alpine Secdb 
                         │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-                        │      ├ Fingerprint     : sha256:78defc92d7f4839c4da8366d81040c340e8ae0bad91162e943772
-                        │      │                   347e268afe8 
+                        │      ├ Fingerprint     : sha256:dbf384b87823ee73f740e8102487ae14e80d96658335df1ccdeeb
+                        │      │                   444e74515e0 
                         │      ├ Title           : busybox: Busybox: Denial of Service via heap overflow in
                         │      │                   evalcommand() function 
                         │      ├ Description     : A heap overflow in the evalcommand() function (shell/ash.c)
@@ -161,8 +161,8 @@
                         │      ├ DataSource       ╭ ID  : alpine 
                         │      │                  ├ Name: Alpine Secdb 
                         │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-                        │      ├ Fingerprint     : sha256:dcd1ce460bbf893b7b05065bdd26b92280039ddcffc47f4f64b70
-                        │      │                   a9b9f4208d4 
+                        │      ├ Fingerprint     : sha256:aba842a375cea6804b3df871958aaddd370f227604251c66dc43d
+                        │      │                   188313ef479 
                         │      ├ Title           : busybox: BusyBox wget: HTTP request-target allows header
                         │      │                   injection 
                         │      ├ Description     : BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and
@@ -218,8 +218,8 @@
                         │      ├ DataSource       ╭ ID  : alpine 
                         │      │                  ├ Name: Alpine Secdb 
                         │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-                        │      ├ Fingerprint     : sha256:6299253ecfb8bfb2dde9e784b5e12ba3d0b9d3cfa2c1908f11f93
-                        │      │                   6358423b234 
+                        │      ├ Fingerprint     : sha256:a787f7caa341e3759377f1e45d8731a84938d17ccfd4e7e1d1adf
+                        │      │                   cecc734ce12 
                         │      ├ Title           : busybox: Heap buffer overflow in wget FTP resume when the
                         │      │                   resume offset exceeds the reported file size 
                         │      ├ Description     : A flaw was found in BusyBox. When resuming a download over
@@ -266,8 +266,8 @@
                         │      ├ DataSource       ╭ ID  : alpine 
                         │      │                  ├ Name: Alpine Secdb 
                         │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-                        │      ├ Fingerprint     : sha256:cf8c5fa17fbd22d3f19ddff0c4f6e44d8328cc75be85c3aab1fd0
-                        │      │                   9e8d7f41e17 
+                        │      ├ Fingerprint     : sha256:5ede9ee446954674198063df4f35d28f5367ccd547e4c1b884971
+                        │      │                   b7c4cfb8f57 
                         │      ├ Title           : busybox: Busybox: Denial of Service via crafted AWK script
                         │      │                   in awk_sub() function 
                         │      ├ Description     : A use-after-free in the awk_sub() function (editors/awk.c)
@@ -312,8 +312,8 @@
                         │      ├ DataSource       ╭ ID  : alpine 
                         │      │                  ├ Name: Alpine Secdb 
                         │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-                        │      ├ Fingerprint     : sha256:5308f8c9f144506a9d13344e2466bf032cd4c6396f65b550e1cba
-                        │      │                   e8374ad143a 
+                        │      ├ Fingerprint     : sha256:c9a77d786668a3c0c5775874fd9a7a9b2ae046bd3c83ba06c80e8
+                        │      │                   48544c6dbf7 
                         │      ├ Title           : busybox: Busybox: Denial of Service via heap overflow in
                         │      │                   evalcommand() function 
                         │      ├ Description     : A heap overflow in the evalcommand() function (shell/ash.c)
@@ -359,8 +359,8 @@
                         │      ├ DataSource       ╭ ID  : alpine 
                         │      │                  ├ Name: Alpine Secdb 
                         │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-                        │      ├ Fingerprint     : sha256:6538e8f7a70f46b63c803b5f3b8329b84760014c84556e3940c6c
-                        │      │                   adcd37ce447 
+                        │      ├ Fingerprint     : sha256:2afe4e90d3fa9466d1835f1daed198fd8b9d00df5a1a4c82f7203
+                        │      │                   2d7eca74a09 
                         │      ├ Title           : busybox: BusyBox wget: HTTP request-target allows header
                         │      │                   injection 
                         │      ├ Description     : BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and
@@ -416,8 +416,8 @@
                         │      ├ DataSource       ╭ ID  : alpine 
                         │      │                  ├ Name: Alpine Secdb 
                         │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-                        │      ├ Fingerprint     : sha256:13cad9daec36268ebaca5b3f4a6e29b22633ed1ed63e87c20503c
-                        │      │                   046fc26260e 
+                        │      ├ Fingerprint     : sha256:21c402e335fd2db8cbf3a826c004cb3373be77e603b80298c424d
+                        │      │                   3c386019f89 
                         │      ├ Title           : busybox: Heap buffer overflow in wget FTP resume when the
                         │      │                   resume offset exceeds the reported file size 
                         │      ├ Description     : A flaw was found in BusyBox. When resuming a download over
@@ -464,8 +464,8 @@
                         │      ├ DataSource       ╭ ID  : alpine 
                         │      │                  ├ Name: Alpine Secdb 
                         │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-                        │      ├ Fingerprint     : sha256:2d81d4c74059d2d7a4712c82c618bf465ac4fd5bc19f90c73b026
-                        │      │                   46806230487 
+                        │      ├ Fingerprint     : sha256:dcb879c29c4d0babb405e3e708244d31e2d389193f75ca0ea4fd5
+                        │      │                   a15099e24cc 
                         │      ├ Title           : busybox: Busybox: Denial of Service via crafted AWK script
                         │      │                   in awk_sub() function 
                         │      ├ Description     : A use-after-free in the awk_sub() function (editors/awk.c)
@@ -510,8 +510,8 @@
                         │      ├ DataSource       ╭ ID  : alpine 
                         │      │                  ├ Name: Alpine Secdb 
                         │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-                        │      ├ Fingerprint     : sha256:082045e956ca9fea51f9ca60b6bd28e4815de7d2aba7ca1dd09cd
-                        │      │                   27f28d12b0a 
+                        │      ├ Fingerprint     : sha256:381bce90e876845069e93a5c0cdca07ad856d0796e5dea325ba6e
+                        │      │                   291845eb935 
                         │      ├ Title           : busybox: Busybox: Denial of Service via heap overflow in
                         │      │                   evalcommand() function 
                         │      ├ Description     : A heap overflow in the evalcommand() function (shell/ash.c)
@@ -557,8 +557,8 @@
                                ├ DataSource       ╭ ID  : alpine 
                                │                  ├ Name: Alpine Secdb 
                                │                  ╰ URL : https://secdb.alpinelinux.org/ 
-                               ├ Fingerprint     : sha256:4e6e8b961c905e7ce2cabab94c7a91039a3b40e8c56d6d1d83d35
-                               │                   e3fcd7264c2 
+                               ├ Fingerprint     : sha256:8a953058dcdfbe6badaa34a9d3524d77729b383d0e6329edc8359
+                               │                   938366da2ed 
                                ├ Title           : busybox: BusyBox wget: HTTP request-target allows header
                                │                   injection 
                                ├ Description     : BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and
