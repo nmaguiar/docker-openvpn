@@ -561,36 +561,6 @@
     - https://www.openwall.com/lists/musl/2026/10/21/1
     PublishedDate: '2026-11-05T16:17:32.15Z'
     LastModifiedDate: '2026-11-12T22:09:39.233Z'
-  - VulnerabilityID: CVE-2026-142125
-    PkgID: openvpn@2.7.9-r0
-    PkgName: openvpn
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/openvpn@2.7.9-r0?arch=x86_64&distro=3.24.4
-      UID: e673e8fdf6454291
-    InstalledVersion: 2.7.9-r0
-    FixedVersion: 2.7.10-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:50954fa9527350e40cf17bcd7a0554a45278236c72677c9c1e568e19030c43ad
-      DiffID: sha256:2e99a0d5c2ba187c3f7ee1685e3588c9b3cccee1262bbc37e52ebe31aa10fda1
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-142125
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:0277dc34634884ece16a2bc3667908ed55ade4c3956af866f2570d014a6bf07e
-    Title: Improper privilege management in the DNS script hook handling in OpenV ...
-    Description: Improper privilege management in the DNS script hook handling in OpenVPN 2.7_alpha1 through 2.7.9 on POSIX platforms allows local unprivileged users to execute arbitrary code with elevated privileges via a crafted temporary file.
-    Severity: HIGH
-    CweIDs:
-    - CWE-501
-    - CWE-829
-    VendorSeverity:
-      amazon: 3
-    References:
-    - https://community.openvpn.net/Security%20Announcements/CVE-2026-142125
-    PublishedDate: '2026-12-14T15:18:03.063Z'
-    LastModifiedDate: '2026-12-18T17:10:54.11Z'
   - VulnerabilityID: CVE-2026-142094
     PkgID: openvpn@2.7.9-r0
     PkgName: openvpn
@@ -631,11 +601,11 @@
     PublishedDate: '2026-12-14T15:18:02.913Z'
     LastModifiedDate: '2026-12-18T17:10:54.11Z'
   - VulnerabilityID: CVE-2026-142125
-    PkgID: openvpn-auth-pam@2.7.9-r0
-    PkgName: openvpn-auth-pam
+    PkgID: openvpn@2.7.9-r0
+    PkgName: openvpn
     PkgIdentifier:
-      PURL: pkg:apk/alpine/openvpn-auth-pam@2.7.9-r0?arch=x86_64&distro=3.24.4
-      UID: d685e9a83383cc8a
+      PURL: pkg:apk/alpine/openvpn@2.7.9-r0?arch=x86_64&distro=3.24.4
+      UID: e673e8fdf6454291
     InstalledVersion: 2.7.9-r0
     FixedVersion: 2.7.10-r0
     Status: fixed
@@ -647,17 +617,25 @@
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:5f3ad511ee955cb22ea20c216079122d742e376f35d05a86e660fee76ef4d178
-    Title: Improper privilege management in the DNS script hook handling in OpenV ...
+    Fingerprint: sha256:0277dc34634884ece16a2bc3667908ed55ade4c3956af866f2570d014a6bf07e
+    Title: 'openvpn: openvpn: Privilege escalation via DNS script hook temporary files'
     Description: Improper privilege management in the DNS script hook handling in OpenVPN 2.7_alpha1 through 2.7.9 on POSIX platforms allows local unprivileged users to execute arbitrary code with elevated privileges via a crafted temporary file.
-    Severity: HIGH
+    Severity: MEDIUM
     CweIDs:
     - CWE-501
     - CWE-829
     VendorSeverity:
       amazon: 3
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H
+        V3Score: 7
     References:
+    - https://access.redhat.com/security/cve/CVE-2026-142125
     - https://community.openvpn.net/Security%20Announcements/CVE-2026-142125
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-142125
+    - https://www.cve.org/CVERecord?id=CVE-2026-142125
     PublishedDate: '2026-12-14T15:18:03.063Z'
     LastModifiedDate: '2026-12-18T17:10:54.11Z'
   - VulnerabilityID: CVE-2026-142094
@@ -698,6 +676,44 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-142094
     - https://www.cve.org/CVERecord?id=CVE-2026-142094
     PublishedDate: '2026-12-14T15:18:02.913Z'
+    LastModifiedDate: '2026-12-18T17:10:54.11Z'
+  - VulnerabilityID: CVE-2026-142125
+    PkgID: openvpn-auth-pam@2.7.9-r0
+    PkgName: openvpn-auth-pam
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/openvpn-auth-pam@2.7.9-r0?arch=x86_64&distro=3.24.4
+      UID: d685e9a83383cc8a
+    InstalledVersion: 2.7.9-r0
+    FixedVersion: 2.7.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:50954fa9527350e40cf17bcd7a0554a45278236c72677c9c1e568e19030c43ad
+      DiffID: sha256:2e99a0d5c2ba187c3f7ee1685e3588c9b3cccee1262bbc37e52ebe31aa10fda1
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-142125
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:5f3ad511ee955cb22ea20c216079122d742e376f35d05a86e660fee76ef4d178
+    Title: 'openvpn: openvpn: Privilege escalation via DNS script hook temporary files'
+    Description: Improper privilege management in the DNS script hook handling in OpenVPN 2.7_alpha1 through 2.7.9 on POSIX platforms allows local unprivileged users to execute arbitrary code with elevated privileges via a crafted temporary file.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-501
+    - CWE-829
+    VendorSeverity:
+      amazon: 3
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H
+        V3Score: 7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-142125
+    - https://community.openvpn.net/Security%20Announcements/CVE-2026-142125
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-142125
+    - https://www.cve.org/CVERecord?id=CVE-2026-142125
+    PublishedDate: '2026-12-14T15:18:03.063Z'
     LastModifiedDate: '2026-12-18T17:10:54.11Z'
   - VulnerabilityID: CVE-2026-124747
     PkgID: ssl_client@1.37.0-r31
