@@ -636,6 +636,7 @@
                         │      ├ References                                                                    
                         │      │                  ─────────────────────────────────────────────────────────────
                         │      │                  http://www.openwall.com/lists/oss-security/2026/10/21/18     
+                        │      │                  http://www.openwall.com/lists/oss-security/2026/12/30/2      
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-107891       
                         │      │                  https://git.musl-libc.org/cgit/musl/commit/?id=7813e9119eb5fe
                         │      │                  681b6750b8a033a0490bca0941                                   
@@ -647,7 +648,7 @@
                         │      │                                                                               
                         │      │                  https://www.openwall.com/lists/musl/2026/10/21/1             
                         │      ├ PublishedDate   : 2026-11-05T16:17:32.15Z 
-                        │      ╰ LastModifiedDate: 2026-11-12T22:09:39.233Z 
+                        │      ╰ LastModifiedDate: 2026-12-30T05:19:35.847Z 
                         ├ [13] ╭ VulnerabilityID : CVE-2026-107891 
                         │      ├ PkgID           : musl-utils@1.2.6-r3 
                         │      ├ PkgName         : musl-utils 
@@ -684,6 +685,7 @@
                         │      ├ References                                                                    
                         │      │                  ─────────────────────────────────────────────────────────────
                         │      │                  http://www.openwall.com/lists/oss-security/2026/10/21/18     
+                        │      │                  http://www.openwall.com/lists/oss-security/2026/12/30/2      
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-107891       
                         │      │                  https://git.musl-libc.org/cgit/musl/commit/?id=7813e9119eb5fe
                         │      │                  681b6750b8a033a0490bca0941                                   
@@ -695,7 +697,7 @@
                         │      │                                                                               
                         │      │                  https://www.openwall.com/lists/musl/2026/10/21/1             
                         │      ├ PublishedDate   : 2026-11-05T16:17:32.15Z 
-                        │      ╰ LastModifiedDate: 2026-11-12T22:09:39.233Z 
+                        │      ╰ LastModifiedDate: 2026-12-30T05:19:35.847Z 
                         ├ [14] ╭ VulnerabilityID : CVE-2026-142094 
                         │      ├ PkgID           : openvpn@2.7.9-r0 
                         │      ├ PkgName         : openvpn 
